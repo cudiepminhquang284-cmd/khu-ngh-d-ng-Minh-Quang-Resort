@@ -57,53 +57,55 @@
   gap: var(--space-3);
 }
 
-/* Hero Banner */
+/* Hero Banner toàn màn hình kiểu ảnh nền phủ tối (giống bố cục hiện đại) */
 .hero {
+  position: relative;
   background-color: var(--color-ink-bg);
+  background-image:
+    linear-gradient(rgb(13 28 26 / 0.56), rgb(13 28 26 / 0.72)),
+    url("../images/hero-resort.jpg");
+  background-size: cover;
+  background-position: center;
   color: var(--color-text-on-dark);
-  padding-block: var(--space-12);
-  border-block-end: 1px solid rgb(255 255 255 / 0.1);
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  text-align: center;
 }
 
-.hero-grid {
+.hero-center {
+  max-inline-size: 48rem;
+  margin-inline: auto;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: var(--space-8);
-  align-items: center;
+  justify-items: center;
 }
 
-.hero-content .eyebrow {
+.hero-center .eyebrow {
   color: var(--color-gold-on-dark);
 }
 
-.hero-content p {
-  color: var(--color-text-muted-on-dark);
+.hero-center h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgb(0 0 0 / 0.35);
+}
+
+.hero-center p {
+  color: rgb(250 248 245 / 0.92);
   font-size: var(--text-lg);
   max-inline-size: 54ch;
+  margin-block-end: var(--space-6);
 }
 
-.hero-visual {
-  background-color: var(--color-ink-surface);
-  border: 1px solid rgb(255 255 255 / 0.12);
-  border-radius: var(--radius-lg);
-  padding: var(--space-4);
-  box-shadow: var(--shadow-md);
-}
-
-.hero-visual img {
-  inline-size: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border-radius: var(--radius-md);
+.hero-center .btn-group {
+  justify-content: center;
 }
 
 .hero-stats {
+  inline-size: 100%;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-4);
   margin-block-start: var(--space-8);
   padding-block-start: var(--space-6);
-  border-block-start: 1px solid rgb(255 255 255 / 0.14);
+  border-block-start: 1px solid rgb(255 255 255 / 0.22);
 }
 
 .stat-value {
