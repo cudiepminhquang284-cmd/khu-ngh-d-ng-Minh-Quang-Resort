@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Đặt phòng trực tuyến tại Minh Quang Resort. Xem địa chỉ, hotline lễ tân và gửi yêu cầu giữ phòng nhanh chóng.">
+  <title>Đặt phòng &amp; Liên hệ | Minh Quang Resort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../index.html">
+        <span class="logo-seal" aria-hidden="true">MQ</span>
+        <span>Minh Quang Resort</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="rooms.html">Hạng phòng</a></li>
+          <li><a href="amenities.html">Tiện ích &amp; Bảng giá</a></li>
+          <li><a class="nav-cta" href="booking.html" aria-current="page">Đặt phòng</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Booking &amp; Hỗ trợ 24/7</span>
+        <h1>Đặt phòng &amp; Liên hệ lễ tân</h1>
+        <p>Điền thông tin lưu trú bên dưới để kiểm tra phòng trống và nhận xác nhận ưu đãi trực tiếp từ Minh Quang Resort.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-two">
+        <div>
+          <article class="info-panel" style="margin-block-end: 1.5rem;">
+            <h2>Thông tin Khu nghỉ dưỡng</h2>
+            <p><strong>Địa chỉ:</strong> Lô 12, Đường Lạc Long Quân, Bãi biển An Bàng, TP. Hội An</p>
+            <p><strong>Nhận / Trả phòng:</strong> Check-in 14:00 · Check-out 12:00</p>
+            <p><strong>Hotline lễ tân:</strong> <a href="tel:0905123456">0905.123.456</a> (24/7)</p>
+            <p><strong>Email đặt phòng:</strong> <a href="mailto:booking@minhquangresort.vn">booking@minhquangresort.vn</a></p>
+            <p class="field-hint" style="margin-block-end: 0;">
+              Lưu ý: Thông tin liên hệ và bảng giá trên là dữ liệu minh họa cho dự án website giới thiệu khách sạn.
+            </p>
+          </article>
+
+          <article class="info-panel">
+            <h2>Quyền lợi khi đặt trực tiếp</h2>
+            <ul class="check-list">
+              <li>Không thu phí đặt cọc trước đối với đơn đặt phòng tiêu chuẩn.</li>
+              <li>Miễn phí đón sân bay Đà Nẵng 1 chiều cho kỳ nghỉ từ 2 đêm.</li>
+              <li>Ưu tiên nâng hạng phòng miễn phí nếu còn phòng trống khi check-in.</li>
+            </ul>
+          </article>
+        </div>
+
+        <form id="booking-form" class="booking-form" aria-labelledby="booking-form-title" novalidate>
+          <h2 id="booking-form-title">Phiếu yêu cầu đặt phòng</h2>
+          <p class="field-hint">Các trường có dấu <span class="req-mark" aria-hidden="true">*</span> là bắt buộc.</p>
+
+          <div class="form-field">
+            <label for="full-name">Họ và tên <span class="req-mark" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="full-name"
+              name="full_name"
+              autocomplete="name"
+              minlength="2"
+              required
+              data-error="full-name-error"
+              placeholder="Ví dụ: Trần Gia Hân"
+            >
+            <span id="full-name-error" class="field-error">Lỗi: Vui lòng nhập họ và tên (tối thiểu 2 ký tự).</span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone">Số điện thoại <span class="req-mark" aria-hidden="true">*</span></label>
+              <span id="phone-hint" class="field-hint">Nhập 9–11 chữ số để lễ tân xác nhận.</span>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                inputmode="tel"
+                pattern="[0-9\s\.\-]{9,14}"
+                required
+                aria-describedby="phone-hint"
+                data-error="phone-error"
+                placeholder="0905123456"
+              >
+              <span id="phone-error" class="field-error">Lỗi: Số điện thoại cần gồm 9–11 chữ số.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email nhận xác nhận</label>
+              <span id="email-hint" class="field-hint">Định dạng: ten@example.com</span>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                aria-describedby="email-hint"
+                data-error="email-error"
+                placeholder="giahan@example.com"
+              >
+              <span id="email-error" class="field-error">Lỗi: Địa chỉ email chưa đúng định dạng.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="checkin-date">Ngày nhận phòng <span class="req-mark" aria-hidden="true">*</span></label>
+              <input
+                type="date"
+                id="checkin-date"
+                name="checkin_date"
+                required
+                data-error="checkin-error"
+              >
+              <span id="checkin-error" class="field-error">Lỗi: Vui lòng chọn ngày nhận phòng hợp lệ.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="checkout-date">Ngày trả phòng <span class="req-mark" aria-hidden="true">*</span></label>
+              <input
+                type="date"
+                id="checkout-date"
+                name="checkout_date"
+                required
+                data-error="checkout-error"
+              >
+              <span id="checkout-error" class="field-error">Lỗi: Ngày trả phòng phải sau ngày nhận phòng.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="room-type">Hạng phòng mong muốn <span class="req-mark" aria-hidden="true">*</span></label>
+              <select id="room-type" name="room_type" required data-error="room-type-error">
+                <option value="">-- Chọn hạng phòng --</option>
+                <option value="deluxe">Deluxe Hướng Vườn (1.850.000đ/đêm)</option>
+                <option value="ocean">Premier Ban Công Biển (2.650.000đ/đêm)</option>
+                <option value="bungalow">Bungalow Gần Biển (2.950.000đ/đêm)</option>
+                <option value="suite">Executive Ocean Suite (3.400.000đ/đêm)</option>
+                <option value="family">Family Suite 2 Phòng Ngủ (3.750.000đ/đêm)</option>
+                <option value="villa">Villa Hồ Bơi Riêng (4.900.000đ/đêm)</option>
+              </select>
+              <span id="room-type-error" class="field-error">Lỗi: Vui lòng chọn một hạng phòng.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="guests">Số lượng khách</label>
+              <select id="guests" name="guests">
+                <option value="1">1 người lớn</option>
+                <option value="2" selected>2 người lớn</option>
+                <option value="3">2 người lớn, 1 trẻ em</option>
+                <option value="4">4 người (Gia đình / Nhóm)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="notes">Yêu cầu đặc biệt (không bắt buộc)</label>
+            <textarea
+              id="notes"
+              name="notes"
+              placeholder="Ví dụ: Cần đón sân bay Đà Nẵng, phòng tầng cao, chuẩn bị nôi em bé..."
+            ></textarea>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Gửi yêu cầu đặt phòng</button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Minh Quang Resort</p>
+          <p>Lô 12, Đường Lạc Long Quân, Bãi biển An Bàng, TP. Hội An, Quảng Nam.</p>
+        </div>
+        <div>
+          <p class="footer-title">Điều hướng</p>
+          <ul class="footer-links">
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="rooms.html">Hạng phòng</a></li>
+            <li><a href="amenities.html">Tiện ích &amp; Bảng giá</a></li>
+            <li><a href="booking.html">Đặt phòng</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Liên hệ lễ tân</p>
+          <ul class="footer-links">
+            <li><a href="tel:0905123456">Hotline: 0905.123.456</a></li>
+            <li><a href="mailto:booking@minhquangresort.vn">booking@minhquangresort.vn</a></li>
+            <li>Nhận phòng: 14:00 · Trả phòng: 12:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Minh Quang Resort — Boutique Hotel &amp; Resort.</span>
+        <span>Website tĩnh HTML5 / CSS3 / Vanilla JS.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

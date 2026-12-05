@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Danh sách 6 hạng phòng và villa tại Minh Quang Resort: Deluxe, Premier Hướng Biển, Bungalow, Family Suite và Villa Hồ Bơi.">
+  <title>Hạng phòng | Minh Quang Resort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../index.html">
+        <span class="logo-seal" aria-hidden="true">MQ</span>
+        <span>Minh Quang Resort</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="rooms.html" aria-current="page">Hạng phòng</a></li>
+          <li><a href="amenities.html">Tiện ích &amp; Bảng giá</a></li>
+          <li><a class="nav-cta" href="booking.html">Đặt phòng</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Không gian lưu trú</span>
+        <h1>Hệ thống Hạng phòng &amp; Villa</h1>
+        <p>Chọn bộ lọc theo nhu cầu nghỉ dưỡng để xem nhanh diện tích, sức chứa tối đa và giá phòng tham khảo mỗi đêm.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Lọc hạng phòng theo phân loại">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tất cả (6)</button>
+          <button class="filter-btn" type="button" data-filter="standard" aria-pressed="false">Tiêu chuẩn</button>
+          <button class="filter-btn" type="button" data-filter="ocean" aria-pressed="false">Hướng Biển</button>
+          <button class="filter-btn" type="button" data-filter="villa" aria-pressed="false">Villa &amp; Bungalow</button>
+          <button class="filter-btn" type="button" data-filter="family" aria-pressed="false">Gia Đình</button>
+        </div>
+
+        <p id="filter-status" class="visually-hidden" aria-live="polite">Đang hiển thị 6 hạng phòng.</p>
+
+        <div class="grid-cards">
+          <article class="card" data-category="standard">
+            <img src="../assets/images/room-deluxe.jpg" alt="Phòng Deluxe Hướng Vườn tại Minh Quang Resort" width="600" height="450">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Tiêu chuẩn</span>
+                <span>36 m² · 2 người lớn</span>
+              </div>
+              <h2>Deluxe Hướng Vườn</h2>
+              <p>Giường King hoặc 2 giường đơn, ban công nhìn ra khu vườn nhiệt đới yên tĩnh và bồn tắm đứng.</p>
+              <div class="card-footer">
+                <span class="price-tag">1.850.000đ / đêm</span>
+                <a href="booking.html?room=deluxe">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ocean">
+            <img src="../assets/images/room-ocean.jpg" alt="Phòng Premier Ban Công Biển tại Minh Quang Resort" width="600" height="450" loading="lazy">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Hướng Biển</span>
+                <span>45 m² · 2–3 khách</span>
+              </div>
+              <h2>Premier Ban Công Biển</h2>
+              <p>Tầng cao hướng thẳng bãi biển An Bàng, ban công rộng đặt bàn trà và bồn tắm ngâm đá tự nhiên.</p>
+              <div class="card-footer">
+                <span class="price-tag">2.650.000đ / đêm</span>
+                <a href="booking.html?room=ocean">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="villa">
+            <img src="../assets/images/room-villa.jpg" alt="Villa Hồ Bơi Riêng tại Minh Quang Resort" width="600" height="450" loading="lazy">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Villa &amp; Bungalow</span>
+                <span>85 m² · 2–4 khách</span>
+              </div>
+              <h2>Villa Hồ Bơi Riêng</h2>
+              <p>Không gian biệt lập với hồ bơi riêng 18 m², sân hiên tắm nắng và phòng khách tách biệt.</p>
+              <div class="card-footer">
+                <span class="price-tag">4.900.000đ / đêm</span>
+                <a href="booking.html?room=villa">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="family">
+            <img src="../assets/images/room-family.jpg" alt="Phòng Family Suite Hai Phòng Ngủ tại Minh Quang Resort" width="600" height="450" loading="lazy">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Gia Đình</span>
+                <span>72 m² · 4–5 khách</span>
+              </div>
+              <h2>Family Suite 2 Phòng Ngủ</h2>
+              <p>Gồm 1 phòng giường King và 1 phòng 2 giường đơn thông nhau, lý tưởng cho gia đình có trẻ nhỏ.</p>
+              <div class="card-footer">
+                <span class="price-tag">3.750.000đ / đêm</span>
+                <a href="booking.html?room=family">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="ocean">
+            <img src="../assets/images/room-suite.jpg" alt="Phòng Executive Ocean Suite tại Minh Quang Resort" width="600" height="450" loading="lazy">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Hướng Biển</span>
+                <span>60 m² · 2–3 khách</span>
+              </div>
+              <h2>Executive Ocean Suite</h2>
+              <p>Phòng góc 2 mặt thoáng view biển toàn cảnh, kèm phòng tiếp khách riêng và ưu tiên nhận phòng sớm.</p>
+              <div class="card-footer">
+                <span class="price-tag">3.400.000đ / đêm</span>
+                <a href="booking.html?room=suite">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="villa">
+            <img src="../assets/images/room-bungalow.jpg" alt="Bungalow Gần Biển tại Minh Quang Resort" width="600" height="450" loading="lazy">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Villa &amp; Bungalow</span>
+                <span>52 m² · 2 khách</span>
+              </div>
+              <h2>Bungalow Gần Biển</h2>
+              <p>Nhà gỗ mái lá phong cách Hội An nằm sát lối ra biển, có hiên võng thư giãn dưới bóng dừa.</p>
+              <div class="card-footer">
+                <span class="price-tag">2.950.000đ / đêm</span>
+                <a href="booking.html?room=bungalow">Đặt phòng này</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Minh Quang Resort</p>
+          <p>Lô 12, Đường Lạc Long Quân, Bãi biển An Bàng, TP. Hội An, Quảng Nam.</p>
+        </div>
+        <div>
+          <p class="footer-title">Điều hướng</p>
+          <ul class="footer-links">
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="rooms.html">Hạng phòng</a></li>
+            <li><a href="amenities.html">Tiện ích &amp; Bảng giá</a></li>
+            <li><a href="booking.html">Đặt phòng</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Liên hệ lễ tân</p>
+          <ul class="footer-links">
+            <li><a href="tel:0905123456">Hotline: 0905.123.456</a></li>
+            <li><a href="mailto:booking@minhquangresort.vn">booking@minhquangresort.vn</a></li>
+            <li>Nhận phòng: 14:00 · Trả phòng: 12:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Minh Quang Resort — Boutique Hotel &amp; Resort.</span>
+        <span>Website tĩnh HTML5 / CSS3 / Vanilla JS.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
