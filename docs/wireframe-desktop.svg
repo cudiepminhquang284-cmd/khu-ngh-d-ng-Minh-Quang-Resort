@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" width="1200" height="940" role="img" aria-label="Wireframe giao diện màn hình rộng Desktop của website Minh Quang Resort">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .frame { fill: #ffffff; stroke: #2c2c2c; stroke-width: 2; }
+      .box { fill: #f6f5f3; stroke: #8a8a8a; stroke-width: 1.5; }
+      .box-header { fill: #1d5c52; stroke: #14453d; stroke-width: 1.5; }
+      .box-hero { fill: #1b312e; stroke: #132422; stroke-width: 1.5; }
+      .box-alt { fill: #f1ede6; stroke: #999999; stroke-width: 1.5; }
+      .box-dark { fill: #132422; stroke: #132422; stroke-width: 1.5; }
+      .cross { stroke: #b5b0a8; stroke-width: 1.4; }
+      .btn { fill: #ffffff; stroke: #2c2c2c; stroke-width: 1.5; rx: 4; }
+      .btn-solid { fill: #1d5c52; stroke: #1d5c52; stroke-width: 1.5; rx: 4; }
+      .btn-outline-w { fill: transparent; stroke: #ffffff; stroke-width: 1.4; rx: 4; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #18201e; }
+      .h1 { font-family: "Segoe UI", Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #ffffff; }
+      .h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #18201e; }
+      .h3 { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #18201e; }
+      .text { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #4e5956; }
+      .text-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; fill: #5c6663; }
+      .text-w { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #ffffff; }
+      .text-w-muted { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #d7e2df; }
+      .text-gold { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #e6c27a; }
+      .anno { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1d5c52; }
+      .anno-line { stroke: #555555; stroke-width: 1.2; fill: none; }
+      .caption { font-family: "Times New Roman", serif; font-size: 17px; font-style: italic; fill: #18201e; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="940" class="bg"/>
+  <text x="100" y="34" class="title">Desktop (Màn hình rộng ≥ 1200px)</text>
+
+  <!-- Browser Frame -->
+  <rect x="100" y="48" width="800" height="830" class="frame"/>
+
+  <!-- 1. STICKY HEADER BAR -->
+  <rect x="100" y="48" width="800" height="54" class="box-header"/>
+  <rect x="125" y="61" width="28" height="28" rx="4" fill="#132422" stroke="#e6c27a" stroke-width="1"/>
+  <text x="139" y="80" text-anchor="middle" class="text-gold">MQ</text>
+  <text x="162" y="80" class="text-w">MINH QUANG RESORT</text>
+  <text x="500" y="80" class="text-w-muted">Trang chủ   |   Hạng phòng   |   Tiện ích &amp; Bảng giá</text>
+  <rect x="800" y="61" width="78" height="28" rx="4" fill="#132422"/>
+  <text x="839" y="79" text-anchor="middle" class="text-w">Đặt phòng</text>
+
+  <!-- 2. HERO BANNER (Full-bleed centered) -->
+  <rect x="100" y="102" width="800" height="232" class="box-hero"/>
+  <line x1="100" y1="102" x2="900" y2="334" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+  <line x1="900" y1="102" x2="100" y2="334" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+  <text x="500" y="132" text-anchor="middle" class="text-gold">BOUTIQUE RESORT · BIỂN AN BÀNG, HỘI AN  [ Nền ảnh hero-resort.jpg phủ tối ]</text>
+  <text x="500" y="164" text-anchor="middle" class="h1">Không Gian Nghỉ Dưỡng Tĩnh Lặng Bên Biển</text>
+  <text x="500" y="188" text-anchor="middle" class="text-w-muted">Kiến trúc gỗ mộc bản địa kết hợp tiện nghi nghỉ dưỡng chuẩn 4.5 sao bên bãi biển An Bàng.</text>
+  <rect x="355" y="206" width="160" height="32" class="btn-solid"/>
+  <text x="435" y="227" text-anchor="middle" class="text-w">Xem Hạng Phòng Ngay</text>
+  <rect x="530" y="206" width="110" height="32" class="btn-outline-w"/>
+  <text x="585" y="227" text-anchor="middle" class="text-w">Đặt phòng</text>
+  <line x1="200" y1="260" x2="800" y2="260" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="300" y="286" text-anchor="middle" class="text-w">42 Phòng</text>
+  <text x="300" y="303" text-anchor="middle" class="text-w-muted">Phòng nghỉ &amp; Villa hồ bơi</text>
+  <text x="500" y="286" text-anchor="middle" class="text-w">50 m</text>
+  <text x="500" y="303" text-anchor="middle" class="text-w-muted">Lối đi riêng ra biển An Bàng</text>
+  <text x="700" y="286" text-anchor="middle" class="text-w">4.9 / 5</text>
+  <text x="700" y="303" text-anchor="middle" class="text-w-muted">Đánh giá khách lưu trú</text>
+
+  <!-- 3. HẠNG PHÒNG NỔI BẬT (4-Column Grid) -->
+  <rect x="100" y="334" width="800" height="236" fill="#faf8f5" stroke="#dcd5c9" stroke-width="1.2"/>
+  <text x="500" y="362" text-anchor="middle" class="h2" style="fill:#1d5c52;">Hạng Phòng Nổi Bật (Lưới 4 cột CSS Grid · R1)</text>
+  <text x="500" y="380" text-anchor="middle" class="text-sm">Tuyển chọn 4 không gian được yêu thích nhất tại Minh Quang Resort</text>
+
+  <!-- Card 1 -->
+  <rect x="124" y="394" width="174" height="158" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <rect x="132" y="402" width="158" height="72" class="box"/>
+  <line x1="132" y1="402" x2="290" y2="474" class="cross"/>
+  <line x1="290" y1="402" x2="132" y2="474" class="cross"/>
+  <text x="211" y="442" text-anchor="middle" class="text-sm">[room-deluxe.jpg]</text>
+  <text x="134" y="494" class="h3">Deluxe Hướng Vườn</text>
+  <text x="134" y="512" class="text-sm">36 m² · 2 khách</text>
+  <text x="134" y="536" class="h3">1.850.000đ / đêm</text>
+
+  <!-- Card 2 -->
+  <rect x="316" y="394" width="174" height="158" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <rect x="324" y="402" width="158" height="72" class="box"/>
+  <line x1="324" y1="402" x2="482" y2="474" class="cross"/>
+  <line x1="482" y1="402" x2="324" y2="474" class="cross"/>
+  <text x="403" y="442" text-anchor="middle" class="text-sm">[room-ocean.jpg]</text>
+  <text x="326" y="494" class="h3">Premier Ban Công Biển</text>
+  <text x="326" y="512" class="text-sm">45 m² · 2–3 khách</text>
+  <text x="326" y="536" class="h3">2.650.000đ / đêm</text>
+
+  <!-- Card 3 -->
+  <rect x="508" y="394" width="174" height="158" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <rect x="516" y="402" width="158" height="72" class="box"/>
+  <line x1="516" y1="402" x2="674" y2="474" class="cross"/>
+  <line x1="674" y1="402" x2="516" y2="474" class="cross"/>
+  <text x="595" y="442" text-anchor="middle" class="text-sm">[room-villa.jpg]</text>
+  <text x="518" y="494" class="h3">Villa Hồ Bơi Riêng</text>
+  <text x="518" y="512" class="text-sm">85 m² · 2–4 khách</text>
+  <text x="518" y="536" class="h3">4.900.000đ / đêm</text>
+
+  <!-- Card 4 -->
+  <rect x="700" y="394" width="174" height="158" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <rect x="708" y="402" width="158" height="72" class="box"/>
+  <line x1="708" y1="402" x2="866" y2="474" class="cross"/>
+  <line x1="866" y1="402" x2="708" y2="474" class="cross"/>
+  <text x="787" y="442" text-anchor="middle" class="text-sm">[room-bungalow.jpg]</text>
+  <text x="710" y="494" class="h3">Bungalow Gần Biển</text>
+  <text x="710" y="512" class="text-sm">52 m² · 2 khách</text>
+  <text x="710" y="536" class="h3">2.950.000đ / đêm</text>
+
+  <!-- 4. TIỆN ÍCH & DỊCH VỤ (3-Column Grid) -->
+  <rect x="100" y="570" width="800" height="145" class="box-alt"/>
+  <text x="124" y="596" class="h2">Tiện Ích &amp; Dịch Vụ Đi Kèm (R2)</text>
+  <rect x="124" y="610" width="238" height="58" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <text x="136" y="632" class="h3">1. Hồ bơi vô cực &amp; Bãi biển riêng</text>
+  <text x="136" y="650" class="text-sm">Hồ bơi 30m, cách biển An Bàng 50m</text>
+
+  <rect x="380" y="610" width="238" height="58" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <text x="392" y="632" class="h3">2. Ẩm thực &amp; Tea Lounge</text>
+  <text x="392" y="650" class="text-sm">Buffet sáng Á – Âu &amp; trà thảo mộc</text>
+
+  <rect x="636" y="610" width="238" height="58" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/>
+  <text x="648" y="632" class="h3">3. Spa trị liệu &amp; Xe đưa đón</text>
+  <text x="648" y="650" class="text-sm">Yoga sáng &amp; xe vào Phố cổ Hội An</text>
+
+  <rect x="124" y="678" width="230" height="26" class="btn"/>
+  <text x="239" y="695" text-anchor="middle" class="text">Xem bảng giá &amp; tiện ích chi tiết</text>
+
+  <!-- 5. CTA ĐẶT PHÒNG -->
+  <rect x="100" y="715" width="800" height="82" class="box-dark"/>
+  <text x="124" y="742" class="text-gold">ƯU ĐÃI ĐẶT TRỰC TIẾP</text>
+  <text x="124" y="764" class="h2" style="fill:#ffffff;">Sẵn sàng cho kỳ nghỉ bình yên của bạn?</text>
+  <text x="124" y="783" class="text-w-muted">Miễn phí đón sân bay Đà Nẵng 1 chiều cho kỳ nghỉ từ 2 đêm trở lên.</text>
+  <rect x="694" y="740" width="180" height="36" class="btn-solid"/>
+  <text x="784" y="762" text-anchor="middle" class="text-w">Gửi yêu cầu đặt phòng</text>
+
+  <!-- 6. FOOTER -->
+  <rect x="100" y="797" width="800" height="81" fill="#0f1c1a" stroke="#132422" stroke-width="1.5"/>
+  <text x="124" y="822" class="text-w">Minh Quang Resort</text>
+  <text x="124" y="840" class="text-w-muted">Bãi biển An Bàng, TP. Hội An</text>
+  <text x="380" y="822" class="text-w">Điều hướng (4 trang)</text>
+  <text x="380" y="840" class="text-w-muted">Trang chủ · Hạng phòng · Tiện ích · Đặt phòng</text>
+  <text x="650" y="822" class="text-w">Liên hệ lễ tân (24/7)</text>
+  <text x="650" y="840" class="text-w-muted">0905.123.456 · booking@minhquangresort.vn</text>
+  <text x="500" y="866" text-anchor="middle" class="text-w-muted">© 2026 Minh Quang Resort — Bài tập lớn A3 FIT4014</text>
+
+  <!-- Annotations on Right -->
+  <line x1="908" y1="75" x2="938" y2="75" class="anno-line"/>
+  <text x="944" y="79" class="anno">STICKY HEADER (#1D5C52)</text>
+
+  <path d="M908,108 L924,108 L924,328 L908,328" class="anno-line"/>
+  <line x1="924" y1="218" x2="938" y2="218" class="anno-line"/>
+  <text x="944" y="222" class="anno">HERO TOÀN KHUNG (R1, R3)</text>
+
+  <path d="M908,340 L924,340 L924,562 L908,562" class="anno-line"/>
+  <line x1="924" y1="451" x2="938" y2="451" class="anno-line"/>
+  <text x="944" y="455" class="anno">4 HẠNG PHÒNG NỔI BẬT (R1)</text>
+
+  <path d="M908,576 L924,576 L924,708 L908,708" class="anno-line"/>
+  <line x1="924" y1="642" x2="938" y2="642" class="anno-line"/>
+  <text x="944" y="646" class="anno">TIỆN ÍCH &amp; BẢNG GIÁ (R2)</text>
+
+  <line x1="908" y1="756" x2="938" y2="756" class="anno-line"/>
+  <text x="944" y="760" class="anno">CTA ĐẶT PHÒNG (R3)</text>
+
+  <line x1="908" y1="838" x2="938" y2="838" class="anno-line"/>
+  <text x="944" y="842" class="anno">FOOTER THỐNG NHẤT</text>
+
+  <text x="500" y="914" text-anchor="middle" class="caption">Hình 2.1. Wireframe giao diện màn hình rộng – Desktop (Minh Quang Resort)</text>
+</svg>
