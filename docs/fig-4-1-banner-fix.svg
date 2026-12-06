@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" role="img" aria-label="Hình 4.1 Đối chiếu trước và sau khi hiệu chỉnh Banner và phông chữ Minh Quang Resort">
+  <defs>
+    <style>
+      .bg { fill: #fcfbfa; }
+      .win { fill: #132422; stroke: #2c3e3b; stroke-width: 2; rx: 10px; }
+      .bar { fill: #1d5c52; }
+      .card-err { fill: #1b312e; stroke: #b3261e; stroke-width: 1.4; stroke-dasharray: 5 4; rx: 8px; }
+      .card-ok { fill: #1b312e; stroke: #e6c27a; stroke-width: 1.4; rx: 8px; }
+      .box-err { fill: #fdeceb; stroke: #e57373; stroke-width: 1.4; rx: 6px; }
+      .box-ok { fill: #e8f5ee; stroke: #4caf50; stroke-width: 1.4; rx: 6px; }
+      .sub-card { fill: #faf8f5; stroke: #dcd5c9; stroke-width: 1.2; rx: 8px; }
+      .title-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .nav-w { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #d7e2df; }
+      .h1-broken { font-family: Georgia, serif; font-size: 24px; font-weight: 700; fill: #ffffff; }
+      .h1-ok { font-family: 'Noto Serif', 'Times New Roman', serif; font-size: 25px; font-weight: 700; fill: #ffffff; }
+      .sub-w { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #d7e2df; }
+      .err-h { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #b3261e; }
+      .err-p { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #7f1d1d; }
+      .ok-h { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #186b42; }
+      .ok-p { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #14532d; }
+      .caption { font-family: 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #18201e; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="560" class="bg"/>
+
+  <!-- ================= LEFT: BEFORE ================= -->
+  <g transform="translate(24, 20)">
+    <rect width="552" height="480" class="win"/>
+    <!-- Browser Bar -->
+    <circle cx="22" cy="20" r="5" fill="#e74c3c"/>
+    <circle cx="38" cy="20" r="5" fill="#f1c40f"/>
+    <circle cx="54" cy="20" r="5" fill="#2ecc71"/>
+    <rect x="74" y="10" width="458" height="22" rx="4" fill="#1b312e"/>
+    <text x="84" y="25" font-family="Consolas, monospace" font-size="10.5" fill="#c9d4d1">cudiepminhquang284-cmd.github.io/... [v0.9-draft]</text>
+
+    <!-- Header -->
+    <rect x="0" y="40" width="552" height="40" fill="#1b312e"/>
+    <text x="20" y="64" class="title-sm" style="fill:#e6c27a;">MQ MINH QUANG RESORT</text>
+    <text x="295" y="64" class="nav-w">Trang chủ   Hạng phòng   Tiện ích   Đặt phòng</text>
+
+    <!-- Hero Broken -->
+    <rect x="18" y="96" width="516" height="248" rx="8" fill="#182a27" stroke="#2c4440"/>
+    <rect x="34" y="112" width="484" height="122" class="card-err"/>
+    <text x="50" y="148" class="h1-broken">Ngh ỉ  Dư ỡ ng  B ê n  Bi ể n</text>
+    <text x="50" y="174" class="sub-w">Phông Georgia tách dấu thanh &amp; ảnh SVG minh họa đơn giản</text>
+    <rect x="50" y="190" width="142" height="30" rx="4" fill="#1d5c52"/>
+    <text x="121" y="209" text-anchor="middle" class="title-sm">KHÁM PHÁ PHÒNG</text>
+
+    <!-- Error Notice -->
+    <rect x="34" y="252" width="484" height="72" class="box-err"/>
+    <circle cx="60" cy="288" r="14" fill="#b3261e"/>
+    <text x="60" y="293" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#ffffff">✕</text>
+    <text x="86" y="278" class="err-h">Vấn đề L1 &amp; L5: Lỗi tách dấu chữ &amp; Banner chưa trực quan</text>
+    <text x="86" y="298" class="err-p">Dấu tiếng Việt bị rời ký tự gốc; ảnh minh họa vector chưa giống thật,</text>
+    <text x="86" y="313" class="err-p">giá phòng trên banner trang chủ chưa nổi bật.</text>
+
+    <!-- Bottom Card Before -->
+    <rect x="18" y="362" width="516" height="96" class="sub-card"/>
+    <rect x="34" y="378" width="76" height="64" rx="6" fill="#e7f1ef" stroke="#c5dcd7"/>
+    <text x="72" y="414" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="10.5" fill="#1d5c52">[SVG]</text>
+    <text x="126" y="400" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#18201e">Deluxe Hư ớ ng Vư ờ n</text>
+    <text x="126" y="420" font-family="'Segoe UI', Arial" font-size="11.5" fill="#4e5956">36 m² · 2 khách</text>
+    <text x="126" y="440" font-family="'Segoe UI', Arial" font-size="12" font-weight="700" fill="#b3261e">Từ 1.850.000đ</text>
+    <rect x="406" y="394" width="110" height="30" rx="5" fill="#fdeceb" stroke="#b3261e"/>
+    <text x="461" y="413" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" font-weight="700" fill="#b3261e">Chưa tối ưu</text>
+  </g>
+
+  <!-- ================= RIGHT: AFTER ================= -->
+  <g transform="translate(604, 20)">
+    <rect width="552" height="480" class="win"/>
+    <!-- Browser Bar -->
+    <circle cx="22" cy="20" r="5" fill="#e74c3c"/>
+    <circle cx="38" cy="20" r="5" fill="#f1c40f"/>
+    <circle cx="54" cy="20" r="5" fill="#2ecc71"/>
+    <rect x="74" y="10" width="458" height="22" rx="4" fill="#1b312e"/>
+    <text x="84" y="25" font-family="Consolas, monospace" font-size="10.5" fill="#e6c27a">cudiepminhquang284-cmd.github.io/... [v1.0.0 Live]</text>
+
+    <!-- Header -->
+    <rect x="0" y="40" width="552" height="40" class="bar"/>
+    <text x="20" y="64" class="title-sm">MQ MINH QUANG RESORT</text>
+    <text x="295" y="64" class="nav-w" style="fill:#ffffff;">Trang chủ   Hạng phòng   Tiện ích   Đặt phòng</text>
+
+    <!-- Hero Fixed -->
+    <rect x="18" y="96" width="516" height="248" rx="8" fill="#182a27" stroke="#e6c27a" stroke-width="1"/>
+    <rect x="34" y="112" width="484" height="122" class="card-ok"/>
+    <text x="276" y="132" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="10.5" font-weight="700" fill="#e6c27a">BOUTIQUE RESORT · BIỂN AN BÀNG [ Ảnh nền hero-resort.jpg ]</text>
+    <text x="276" y="162" text-anchor="middle" class="h1-ok">Không Gian Nghỉ Dưỡng Bên Biển</text>
+    <text x="276" y="184" text-anchor="middle" class="sub-w">Kiến trúc gỗ mộc bản địa · Tiện nghi chuẩn 4.5 sao</text>
+    <rect x="192" y="196" width="168" height="28" rx="4" fill="#1d5c52"/>
+    <text x="276" y="214" text-anchor="middle" class="title-sm">Xem Hạng Phòng Ngay</text>
+
+    <!-- Success Notice -->
+    <rect x="34" y="252" width="484" height="72" class="box-ok"/>
+    <circle cx="60" cy="288" r="14" fill="#186b42"/>
+    <text x="60" y="293" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#ffffff">✓</text>
+    <text x="86" y="278" class="ok-h">Đã sửa: Chuẩn Noto Serif + Hero toàn khung + 7 ảnh JPG thật</text>
+    <text x="86" y="298" class="ok-p">Tiếng Việt liền mạch sắc nét; ảnh chụp resort &amp; phòng nghỉ chân thực,</text>
+    <text x="86" y="313" class="ok-p">lưới 4 hạng phòng hiển thị rõ mức giá mỗi đêm.</text>
+
+    <!-- Bottom Card After -->
+    <rect x="18" y="362" width="516" height="96" class="sub-card"/>
+    <rect x="34" y="378" width="76" height="64" rx="6" fill="#1d5c52"/>
+    <text x="72" y="414" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="10.5" font-weight="700" fill="#ffffff">[JPG 4:3]</text>
+    <text x="126" y="400" font-family="'Noto Serif', 'Times New Roman', serif" font-size="15" font-weight="700" fill="#18201e">Deluxe Hướng Vườn</text>
+    <text x="126" y="420" font-family="'Segoe UI', Arial" font-size="11.5" fill="#4e5956">36 m² · 2 khách · Bữa sáng buffet</text>
+    <text x="126" y="440" font-family="'Segoe UI', Arial" font-size="12.5" font-weight="700" fill="#1d5c52">1.850.000đ / đêm</text>
+    <rect x="406" y="394" width="110" height="30" rx="5" fill="#e8f5ee" stroke="#186b42"/>
+    <text x="461" y="413" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" font-weight="700" fill="#186b42">Chuẩn Live v1.0.0</text>
+  </g>
+
+  <text x="590" y="534" text-anchor="middle" class="caption">Hình 4.1. Đối chiếu trước và sau khi hiệu chỉnh Banner, hình ảnh và phông chữ (Minh Quang Resort)</text>
+</svg>

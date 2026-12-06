@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" role="img" aria-label="Hình 4.3 Đối chiếu trước và sau khi căn chỉnh lưới thẻ và chuẩn hóa biểu mẫu đặt phòng Minh Quang Resort">
+  <defs>
+    <style>
+      .bg { fill: #fcfbfa; }
+      .panel { fill: #132422; stroke: #2c3e3b; stroke-width: 2; rx: 10px; }
+      .box-err { fill: #fdeceb; stroke: #e57373; stroke-width: 1.4; rx: 6px; }
+      .box-ok { fill: #e8f5ee; stroke: #4caf50; stroke-width: 1.4; rx: 6px; }
+      .input-err { fill: #1b312e; stroke: #b3261e; stroke-width: 1.3; stroke-dasharray: 5 3; rx: 5px; }
+      .input-ok { fill: #1b312e; stroke: #4caf50; stroke-width: 1.4; rx: 5px; }
+      .card-bad { fill: #1b312e; stroke: #b3261e; stroke-width: 1.2; rx: 6px; }
+      .card-good { fill: #1b312e; stroke: #4e5956; stroke-width: 1.2; rx: 6px; }
+      .card-focus { fill: #1b312e; stroke: #e6c27a; stroke-width: 2.4; rx: 6px; }
+      .head-w { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #ffffff; }
+      .sec-err { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #f48fb1; }
+      .sec-ok { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #81c784; }
+      .txt-w { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #faf8f5; }
+      .txt-m { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #c9d4d1; }
+      .err-t { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #ef9a9a; }
+      .ok-t { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #a5d6a7; }
+      .caption { font-family: 'Times New Roman', serif; font-size: 17px; font-style: italic; fill: #18201e; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="560" class="bg"/>
+
+  <!-- ================= LEFT: BEFORE ================= -->
+  <g transform="translate(22, 18)">
+    <rect width="556" height="482" class="panel"/>
+    <text x="20" y="34" class="head-w">Trước hiệu chỉnh: Biểu mẫu &amp; Bố cục chưa chuẩn</text>
+    <rect x="394" y="16" width="144" height="24" rx="4" fill="#fdeceb" stroke="#b3261e"/>
+    <text x="466" y="32" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" font-weight="700" fill="#b3261e">Lỗi :invalid &amp; ngày</text>
+    <line x1="0" y1="50" x2="556" y2="50" stroke="#2c4440"/>
+
+    <!-- Section 1 -->
+    <text x="20" y="76" class="sec-err">1. Khuyết tật Biểu mẫu đặt phòng:</text>
+    <rect x="20" y="90" width="516" height="36" class="input-err"/>
+    <text x="34" y="112" class="txt-m">Số điện thoại (báo đỏ ngay khi chưa nhập xong · thiếu pattern)</text>
+    <text x="524" y="112" text-anchor="end" class="err-t">✕ Báo lỗi sớm</text>
+
+    <rect x="20" y="136" width="516" height="36" class="input-err"/>
+    <text x="34" y="158" class="txt-m">Ngày nhận: 10/12  |  Ngày trả: 08/12 (cho gửi dù ngày trả sai)</text>
+    <text x="524" y="158" text-anchor="end" class="err-t">✕ Thiếu check ngày</text>
+
+    <!-- Section 2 -->
+    <text x="20" y="204" class="sec-err">2. Khuyết tật Lưới thẻ &amp; Bảng giá trên mobile:</text>
+    <rect x="20" y="218" width="154" height="118" class="card-bad"/>
+    <rect x="30" y="228" width="134" height="38" rx="4" fill="#2c4440"/>
+    <text x="30" y="284" class="txt-w" style="font-weight:700;">Deluxe Vườn</text>
+    <text x="30" y="302" font-family="Arial" font-size="11" fill="#e6c27a">1.850.000đ</text>
+    <text x="30" y="322" class="err-t">Lệch chiều cao</text>
+
+    <rect x="190" y="218" width="166" height="132" class="card-bad"/>
+    <rect x="200" y="228" width="146" height="38" rx="4" fill="#2c4440"/>
+    <text x="200" y="284" class="txt-w" style="font-weight:700;">Villa Hồ Bơi Riêng</text>
+    <text x="200" y="302" font-family="Arial" font-size="11" fill="#e6c27a">4.900.000đ</text>
+    <text x="200" y="328" class="err-t">Bảng giá tràn ngang</text>
+
+    <rect x="372" y="218" width="164" height="104" class="card-bad"/>
+    <rect x="382" y="228" width="144" height="38" rx="4" fill="#2c4440"/>
+    <text x="382" y="284" class="txt-w" style="font-weight:700;">Bungalow Biển</text>
+    <text x="382" y="302" font-family="Arial" font-size="11" fill="#e6c27a">2.950.000đ</text>
+
+    <!-- Bottom Box -->
+    <rect x="20" y="368" width="516" height="94" class="box-err"/>
+    <text x="36" y="392" font-family="'Segoe UI', Arial" font-size="12.5" font-weight="700" fill="#b3261e">Hậu quả trước khi hiệu chỉnh:</text>
+    <text x="36" y="416" font-family="'Segoe UI', Arial" font-size="11.5" fill="#7f1d1d">• Khách hàng gặp cảnh báo lỗi sớm gây khó chịu; có thể chọn ngày trả &lt;= ngày nhận.</text>
+    <text x="36" y="438" font-family="'Segoe UI', Arial" font-size="11.5" fill="#7f1d1d">• Bảng giá nhiều cột khó đọc trên 375px; thẻ phòng lệch hàng không đều.</text>
+  </g>
+
+  <!-- ================= RIGHT: AFTER ================= -->
+  <g transform="translate(602, 18)">
+    <rect width="556" height="482" class="panel"/>
+    <text x="20" y="34" class="head-w">Sau hiệu chỉnh: Chuẩn :user-invalid, @container &amp; Grid</text>
+    <rect x="404" y="16" width="134" height="24" rx="4" fill="#e8f5ee" stroke="#186b42"/>
+    <text x="471" y="32" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" font-weight="700" fill="#186b42">✓ Chuẩn mực A11y</text>
+    <line x1="0" y1="50" x2="556" y2="50" stroke="#2c4440"/>
+
+    <!-- Section 1 -->
+    <text x="20" y="76" class="sec-ok">1. Biểu mẫu đặt phòng chuẩn ngữ nghĩa &amp; kiểm tra thông minh:</text>
+    <text x="20" y="96" class="txt-w">Số điện thoại * (pattern="[0-9\s\.\-]{9,14}" · :user-invalid)</text>
+    <rect x="20" y="102" width="516" height="30" class="input-ok"/>
+    <text x="32" y="121" class="txt-w">0905123456</text>
+    <text x="524" y="121" text-anchor="end" class="ok-t">✓ Đồng bộ aria-invalid</text>
+
+    <text x="20" y="148" class="txt-w">Ngày nhận &amp; Ngày trả (syncDateConstraints · ?room=villa tự chọn)</text>
+    <rect x="20" y="154" width="516" height="30" class="input-ok"/>
+    <text x="32" y="173" class="txt-w">10/12/2026 → 12/12/2026 · Villa Hồ Bơi Riêng</text>
+    <text x="524" y="173" text-anchor="end" class="ok-t">✓ Ngày trả &gt; Ngày nhận</text>
+
+    <!-- Section 2 -->
+    <text x="20" y="212" class="sec-ok">2. Lưới thẻ CSS Grid đồng đều, @container &amp; :focus-visible:</text>
+    <rect x="20" y="226" width="160" height="120" class="card-good"/>
+    <rect x="30" y="236" width="140" height="42" rx="4" fill="#1d5c52"/>
+    <text x="30" y="296" class="txt-w" style="font-weight:700;">Deluxe Hướng Vườn</text>
+    <text x="30" y="314" font-family="Arial" font-size="11" fill="#e6c27a">1.850.000đ / đêm</text>
+    <text x="30" y="334" class="ok-t">Grid 4 cột đồng đều</text>
+
+    <rect x="198" y="226" width="160" height="120" class="card-focus"/>
+    <rect x="208" y="236" width="140" height="42" rx="4" fill="#1d5c52"/>
+    <text x="208" y="296" class="txt-w" style="font-weight:700;">Villa Hồ Bơi Riêng</text>
+    <text x="208" y="314" font-family="Arial" font-size="11" fill="#e6c27a">4.900.000đ / đêm</text>
+    <text x="208" y="334" font-family="Arial" font-size="10.5" font-weight="700" fill="#e6c27a">:focus-visible rõ nét</text>
+
+    <rect x="376" y="226" width="160" height="120" class="card-good"/>
+    <rect x="386" y="236" width="140" height="42" rx="4" fill="#1d5c52"/>
+    <text x="386" y="296" class="txt-w" style="font-weight:700;">Bungalow Gần Biển</text>
+    <text x="386" y="314" font-family="Arial" font-size="11" fill="#e6c27a">2.950.000đ / đêm</text>
+    <text x="386" y="334" class="ok-t">@container &lt; 600px</text>
+
+    <!-- Bottom Box -->
+    <rect x="20" y="368" width="516" height="94" class="box-ok"/>
+    <text x="36" y="392" font-family="'Segoe UI', Arial" font-size="12.5" font-weight="700" fill="#186b42">Ưu điểm đạt được sau khi hiệu chỉnh:</text>
+    <text x="36" y="416" font-family="'Segoe UI', Arial" font-size="11.5" fill="#14532d">• Báo lỗi đúng lúc (:user-invalid + blur/submit), tự điền phòng từ ?room=..., kiểm tra ngày hợp lệ.</text>
+    <text x="36" y="438" font-family="'Segoe UI', Arial" font-size="11.5" fill="#14532d">• Thẻ phòng đều hàng nhờ flex: 1; bảng giá tự xếp thẻ dọc trên mobile qua @container.</text>
+  </g>
+
+  <text x="590" y="534" text-anchor="middle" class="caption">Hình 4.3. Đối chiếu trước và sau khi căn chỉnh lưới, bảng giá và biểu mẫu đặt phòng (Minh Quang Resort)</text>
+</svg>
